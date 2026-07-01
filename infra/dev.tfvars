@@ -1,0 +1,11 @@
+goldenpath_repo      = "goldenpath"
+goldenpath_org       = "jonathannevarez-sc"
+goldenpath_version   = "v0.3.7"
+project_id           = "gcp-sanbox-learning"
+region               = "us-central1"
+service_name         = "golden-cloud-run"
+environment          = "dev"
+artifact_registry_repo = "shop-services"
+zero_cost            = true
+container_port       = 8000
+health_check_path    = "/api/health"
